@@ -1,0 +1,764 @@
+{
+  "_comentario": "Guia do Phantom Blade Zero para PC (Steam, 66 conquistas). Nomes e descrições em português vêm da própria Steam; este arquivo só acrescenta regiões, perdíveis e passo a passo, casando pelo nome em inglês. Fontes: PowerPyx (36 troféus em comum com o PS5, lido em 28/11/2026) e metabot.gg (conquistas exclusivas do PC: nenhuma perdível). Dica do guia: save manual no início e no fim de cada região.",
+  "versao_schema": 2,
+  "jogo": {
+    "nome": "Phantom Blade Zero",
+    "plataforma": "PC",
+    "steam_appid": "4115450"
+  },
+  "fontes": [
+    "https://powerpyx.com/phantom-blade-zero-trophy-guide-roadmap",
+    "https://metabot.gg/en/phantom-blade-zero/guides/trophy-guide"
+  ],
+  "_nota_capitulos": "O guia cita 9 regiões, com progressão quase linear. A ordem das regiões 4 a 7 veio da lista do guia de coletáveis do PowerPyx (o guia não as numera); ajuste se no jogo for diferente.",
+  "capitulos": [
+    {
+      "id": "r01",
+      "ordem": 1,
+      "nome": "Weeping Creek Valley"
+    },
+    {
+      "id": "r02",
+      "ordem": 2,
+      "nome": "Crimson Forest"
+    },
+    {
+      "id": "r03",
+      "ordem": 3,
+      "nome": "Village of Lu"
+    },
+    {
+      "id": "r04",
+      "ordem": 4,
+      "nome": "Pangzhen"
+    },
+    {
+      "id": "r05",
+      "ordem": 5,
+      "nome": "Mandate Encampment"
+    },
+    {
+      "id": "r06",
+      "ordem": 6,
+      "nome": "Meigu Lake"
+    },
+    {
+      "id": "r07",
+      "ordem": 7,
+      "nome": "Mountain of Imprisonment"
+    },
+    {
+      "id": "r08",
+      "ordem": 8,
+      "nome": "Mirage Estate (Pangzhen)"
+    },
+    {
+      "id": "r09",
+      "ordem": 9,
+      "nome": "Mount Soulrend"
+    }
+  ],
+  "trofeus": [
+    {
+      "id": "defy-destiny",
+      "nome": "Defy Destiny",
+      "descricao": "Earn all remaining trophies",
+      "tipo": "platina",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Conquiste todos os outros troféus. Não precisa de DLC."
+      ]
+    },
+    {
+      "id": "the-hearts-journey",
+      "nome": "The Heart's Journey",
+      "descricao": "Escape the Pursuers on the Main Road",
+      "tipo": "bronze",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [],
+      "onde": "História (o guia não diz em qual região)",
+      "instrucoes": [
+        "Troféu da história, não tem como perder."
+      ]
+    },
+    {
+      "id": "with-heart-and-blood",
+      "nome": "With Heart and Blood",
+      "descricao": "All Comes to Light",
+      "tipo": "ouro",
+      "perdivel": true,
+      "conferir": true,
+      "onde": "Final verdadeiro (True Ending)",
+      "ponto_sem_retorno": "Cumprir os requisitos antes de disparar o final",
+      "instrucoes": [
+        "Recebido ao concluir o final VERDADEIRO do jogo.",
+        "Requisito: completar todas as tales com ícone ROXO no diário.",
+        "Os detalhes estão no 'True Ending Guide' separado do PowerPyx. Confira lá a lista exata."
+      ],
+      "etapas": [
+        {
+          "capitulo": "r08",
+          "texto": "Ao receber o objetivo de entrar em Mirage Estate pela Green Serpent House (Pangzhen), comece a cumprir os requisitos do final verdadeiro: todas as tales roxas do diário (ver True Ending Guide)."
+        },
+        {
+          "capitulo": "r09",
+          "texto": "Em Mount Soulrend, limpe o que faltou dos requisitos do final verdadeiro e então dispare o True Ending."
+        }
+      ]
+    },
+    {
+      "id": "the-axes-grudge",
+      "nome": "The Axe's Grudge",
+      "descricao": "Defeat Axemaster Peng Meng",
+      "tipo": "bronze",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r01"
+      ],
+      "onde": "Chefe obrigatório no meio de Weeping Creek Valley"
+    },
+    {
+      "id": "scarlet-wraithblade",
+      "nome": "Scarlet Wraithblade",
+      "descricao": "Defeat Hua, the Bride",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [
+        "r01"
+      ],
+      "onde": "Chefe opcional em Weeping Creek Valley",
+      "instrucoes": [
+        "Do sino 'Valley Sha-Chi Tower 1st Floor', vá para trás da torre pela direita.",
+        "Deslize pelo buraco até uma ponte de madeira e siga o caminho para a esquerda até o fim.",
+        "IMPORTANTE: pegue a Flesh Lily na arena dela (necessária para The Healer's Legacy)."
+      ]
+    },
+    {
+      "id": "the-hunt",
+      "nome": "The Hunt",
+      "descricao": "Defeat the Hunt, Hunter of the Order",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r01"
+      ],
+      "onde": "Chefe obrigatório no fim de Weeping Creek Valley"
+    },
+    {
+      "id": "a-thousand-cups-drained",
+      "nome": "A Thousand Cups Drained",
+      "descricao": "Defeat Hua Qianxiao, the Sword Fanatic",
+      "tipo": "bronze",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r02"
+      ],
+      "onde": "Chefe obrigatório no início de Crimson Forest"
+    },
+    {
+      "id": "the-shattered-mirror",
+      "nome": "The Shattered Mirror",
+      "descricao": "Defeat Bai Chilian, Lady of the Twin Serpents",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r02"
+      ],
+      "onde": "Chefe obrigatório no fim de Crimson Forest",
+      "instrucoes": [
+        "ATENÇÃO: antes de enfrentá-la, aceite 'Secrets of the Baishan Sect' e termine 'A Healer's Mercy' (perdíveis)."
+      ]
+    },
+    {
+      "id": "will-we-meet-again",
+      "nome": "Will We Meet Again?",
+      "descricao": "Defeat Mu Xiaokui, the Young Mistress of the Order",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r03"
+      ],
+      "onde": "Chefe obrigatório no fim de Village of Lu"
+    },
+    {
+      "id": "the-lions-spirit-lives-on",
+      "nome": "The Lion's Spirit Lives On",
+      "descricao": "Defeat Flame, the Lion Dance Grandmaster",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r04"
+      ],
+      "onde": "Chefe obrigatório no início da primeira parte de Pangzhen"
+    },
+    {
+      "id": "sword-against-the-seven-stars",
+      "nome": "Sword Against the Seven-Stars",
+      "descricao": "Defeat the Chief Disciple of the Seven-Stars",
+      "tipo": "prata",
+      "perdivel": false,
+      "capitulos": [
+        "r05"
+      ],
+      "onde": "Chefe opcional no meio de Mandate Encampment"
+    },
+    {
+      "id": "crossroads-of-blood",
+      "nome": "Crossroads of Blood",
+      "descricao": "Defeat Huangxing, the Kunlun Renegade",
+      "tipo": "prata",
+      "perdivel": false,
+      "capitulos": [
+        "r07"
+      ],
+      "onde": "Chefe opcional no fim de Mountain of Imprisonment"
+    },
+    {
+      "id": "nothing-goes-to-waste",
+      "nome": "Nothing Goes to Waste",
+      "descricao": "Defeat the Puppet Scavenger",
+      "tipo": "prata",
+      "perdivel": false,
+      "capitulos": [
+        "r01"
+      ],
+      "onde": "Chefe opcional em Weeping Creek Valley, na área lateral Crimson Manor"
+    },
+    {
+      "id": "all-return-to-dust",
+      "nome": "All Return to Dust",
+      "descricao": "Defeat Lei Dang, the Order's Envoy",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r08"
+      ],
+      "onde": "Chefe obrigatório no fim de Mirage Estate (Pangzhen)"
+    },
+    {
+      "id": "the-white-shadow",
+      "nome": "The White Shadow",
+      "descricao": "Defeat the Blizzard Blademaster",
+      "tipo": "prata",
+      "perdivel": false,
+      "capitulos": [
+        "r06"
+      ],
+      "onde": "Chefe opcional no fim da área Phantom Illusionist Ruins, em Meigu Lake"
+    },
+    {
+      "id": "saw-it-through",
+      "nome": "Saw It Through",
+      "descricao": "Defeat the Saw and the Crusher",
+      "tipo": "prata",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r09"
+      ],
+      "onde": "Chefe obrigatório no meio de Mount Soulrend"
+    },
+    {
+      "id": "all-dreams-must-end",
+      "nome": "All Dreams Must End",
+      "descricao": "All Schemes Come to Nothing",
+      "tipo": "ouro",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r09"
+      ],
+      "onde": "Chefe final do final normal: Meng Hua, the Merciful Lady of the Blossom Veil"
+    },
+    {
+      "id": "master-of-the-misty-waters",
+      "nome": "Master of the Misty Waters",
+      "descricao": "Defeat Blackwater Leader You Loong, Zither Maiden Yan Qiansui, and the One-Eyed Archer",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [
+        "r06"
+      ],
+      "onde": "Três chefes opcionais em Meigu Lake",
+      "instrucoes": [
+        "You Loong também pode aparecer em Pangzhen, mas o que conta é o de Meigu Lake."
+      ]
+    },
+    {
+      "id": "the-four-freed",
+      "nome": "The Four Freed",
+      "descricao": "Defeat the Four Great Puppets: Yuzan, Yubi, Yuding, and Yucong",
+      "tipo": "ouro",
+      "perdivel": false,
+      "onde": "Quatro chefes em regiões diferentes",
+      "etapas": [
+        {
+          "capitulo": "r02",
+          "texto": "Yucong (opcional): fica do outro lado do lago congelado e está ligado à side quest 'Triple Threat'. Comece essa quest cedo."
+        },
+        {
+          "capitulo": "r03",
+          "texto": "Yuzan: chefe obrigatório no fim de Village of Lu."
+        },
+        {
+          "capitulo": "r05",
+          "texto": "Yubi (opcional): no fim de Mandate Encampment."
+        },
+        {
+          "capitulo": "r08",
+          "texto": "Yuding: chefe obrigatório no meio de Mirage Estate."
+        },
+        {
+          "capitulo": "r09",
+          "texto": "Para terminar 'Triple Threat'/Yucong: as etapas finais exigem Mirage Estate concluído e a área nevada de Crimson Forest."
+        }
+      ]
+    },
+    {
+      "id": "the-two-blade-masters",
+      "nome": "The Two Blade Masters",
+      "descricao": "Defeat Zhu Yuan and Commander Bi Feng",
+      "tipo": "bronze",
+      "perdivel": false,
+      "onde": "Dois chefes opcionais (o guia diz que ambos são requisito do final verdadeiro)",
+      "etapas": [
+        {
+          "capitulo": "r06",
+          "texto": "Zhu Yuan (opcional): na Sha-Chi Tower, em Meigu Lake."
+        },
+        {
+          "capitulo": "r07",
+          "texto": "Commander Bi Feng (opcional): no meio de Mountain of Imprisonment."
+        }
+      ]
+    },
+    {
+      "id": "three-wardens-fall",
+      "nome": "Three Wardens Fall",
+      "descricao": "Defeat the three Shadow Wardens: Cavalrybane, Soulclaimer, and Heartpiercer.",
+      "tipo": "bronze",
+      "perdivel": false,
+      "historia": true,
+      "etapas": [
+        {
+          "capitulo": "r04",
+          "texto": "Cavalrybane: no meio de Pangzhen. Soulclaimer: perto da entrada para Meigu Lake, em Pangzhen. Ambos obrigatórios."
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Heartpiercer (obrigatório): na White Serpent House, em Meigu Lake."
+        }
+      ]
+    },
+    {
+      "id": "forbidden-arts-beneath-the-lake",
+      "nome": "Forbidden Arts Beneath the Lake",
+      "descricao": "Complete [Secrets at the Heart of the Lake]",
+      "tipo": "prata",
+      "perdivel": true,
+      "conferir": true,
+      "onde": "Tale 'Secrets at the Heart of the Lake' (requisito do final verdadeiro)",
+      "instrucoes": [
+        "Tale de várias etapas. O passo a passo completo está no 'True Ending Guide' do PowerPyx: confira lá."
+      ],
+      "etapas": [
+        {
+          "capitulo": "r03",
+          "texto": "A tale começa quando você coleta uma das Memory Flowers de Firefly em Village of Lu."
+        }
+      ]
+    },
+    {
+      "id": "phantom-and-blade",
+      "nome": "Phantom and Blade",
+      "descricao": "Complete [Bloodline Awakening]",
+      "tipo": "prata",
+      "perdivel": false,
+      "onde": "Tale 'Bloodline Awakening': 5 encontros nos Long Pillars (requisito do final verdadeiro)",
+      "instrucoes": [
+        "A tale começa quando você encontra o primeiro Long Pillar.",
+        "Vença os 5 encontros dos Long Pillars (qualquer ordem). O troféu vem depois do 5º."
+      ],
+      "etapas": [
+        {
+          "capitulo": "r01",
+          "texto": "Long Pillar de Weeping Creek Valley."
+        },
+        {
+          "capitulo": "r02",
+          "texto": "Long Pillar de Crimson Forest."
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Long Pillar de Pangzhen."
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Dois Long Pillars: Meigu Lake East e Meigu Lake Phantom Illusionist Ruins."
+        }
+      ]
+    },
+    {
+      "id": "the-last-of-baishan",
+      "nome": "The Last of Baishan",
+      "descricao": "Complete [Secrets of the Baishan Sect]",
+      "tipo": "bronze",
+      "perdivel": true,
+      "onde": "Tale 'Secrets of the Baishan Sect' (Crimson Forest → Mandate Encampment)",
+      "etapas": [
+        {
+          "capitulo": "r02",
+          "texto": "Aceite com Lanlan na ponte gigante perto do sino Thieves' Camp. Depois, no sino Cliffside Lodge, pegue a Crimson Forest Cellar Crank, destranque o porão, caia na prancha para pegar a Crimson Forest Secret Chamber Crank e use-a para abrir a porta e falar com a garota.",
+          "ponto_sem_retorno": "Aceitar ANTES de derrotar Bai Chilian (fim de Crimson Forest)"
+        },
+        {
+          "capitulo": "r05",
+          "texto": "No sino The Confinement, derrote Wu Lengshuang, The Soft Sword, e interaja com o corpo nas flores. Termine Mandate Encampment: depois de derrotar Yubi, No. 21 Swordfighter Puppet, uma cena libera o troféu.",
+          "ponto_sem_retorno": "Interagir com o corpo nas flores antes de avançar para a próxima etapa, senão a tale falha"
+        }
+      ]
+    },
+    {
+      "id": "together-till-the-end",
+      "nome": "Together Till the End",
+      "descricao": "Complete [The Journey Home]",
+      "tipo": "bronze",
+      "perdivel": true,
+      "onde": "Tale 'The Journey Home' (Old Man Gen)",
+      "etapas": [
+        {
+          "capitulo": "r03",
+          "texto": "Aceite com Old Man Gen no sino Old Man Gen's Hideout. Depois de abrir a porta trancada no fim de Village of Lu, volte a ele e aceite o pedido.",
+          "ponto_sem_retorno": "Cumpra o 1º objetivo antes de entrar em Pangzhen"
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Em Pangzhen, no sino Pond of Fading Song, vire-se, vá para a direita, queime os galhos e siga até a casa de Old Man Gen no fim. Abra, interaja com o cadáver e volte a Old Man Gen em Village of Lu. Faça isso logo."
+        }
+      ]
+    },
+    {
+      "id": "a-wanderers-honor",
+      "nome": "A Wanderer's Honor",
+      "descricao": "Complete [Young Master Lan]",
+      "tipo": "bronze",
+      "perdivel": true,
+      "onde": "Tale 'Young Master Lan'",
+      "etapas": [
+        {
+          "capitulo": "r03",
+          "texto": "Aceite com Young Master Lan no sino Young Master Lan Hideout. Depois da porta trancada no fim de Village of Lu, volte a ele.",
+          "ponto_sem_retorno": "Cumpra o 1º objetivo antes de entrar em Pangzhen"
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Em Pangzhen, vá ao Pavilion of Knowledge Crossroads e siga a estrada: uma cena dá a Lan Manor Key. Descanse em qualquer sino, volte, derrote os inimigos, fale com ele de novo e entre na mansão. O troféu vem depois da cena. Faça isso logo."
+        }
+      ]
+    },
+    {
+      "id": "spectral-blade",
+      "nome": "Spectral Blade",
+      "descricao": "Complete [A Severed Mindseal]",
+      "tipo": "bronze",
+      "perdivel": true,
+      "onde": "Tale 'A Severed Mindseal' (Shadow Warden amigável, 3 etapas)",
+      "etapas": [
+        {
+          "capitulo": "r01",
+          "texto": "Aceite com o Shadow Warden no sino Valley Sha-Chi Tower Summit. Desça a escada gigante perto desse sino, derrote o inimigo e pegue a Sha-Chi Tower Furnace Inspection Crank. Use-a na fornalha do sino Valley Sha-Chi Tower 1st Floor para pegar a Primal Stone e entregue-a.",
+          "ponto_sem_retorno": "Concluir o 1º objetivo ANTES de sair de Weeping Creek Valley"
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Vá até a Sha-Chi Tower a partir da doca ao norte de Pangzhen, seguindo para o leste pelas docas (NÃO pelo barco). Encontre o Friendly Shadow Warden no topo."
+        },
+        {
+          "capitulo": "r09",
+          "texto": "Etapa final em Crimson Forest, que só fica disponível depois de Mirage Estate e Mount Soulrend, quando a área sudeste fica nevada. Suba até o topo e entregue a última Primal Stone ao Friendly Shadow Warden."
+        }
+      ]
+    },
+    {
+      "id": "the-healers-legacy",
+      "nome": "The Healer's Legacy",
+      "descricao": "Complete [Flesh Lily], [Apprentice Healer], and [A Healer's Mercy]",
+      "tipo": "bronze",
+      "perdivel": true,
+      "onde": "Três tales da curandeira Yu'er. Todas são fáceis de perder: faça cedo",
+      "etapas": [
+        {
+          "capitulo": "r01",
+          "texto": "Flesh Lily (parte 1): começa sozinha ao conhecer Yu'er. Pegue a Flesh Lily na arena de Hua, the Bride, e entregue a Yu'er no sino Outpost. Apprentice Healer: depois de derrotar Peng Meng, aceite com Yu'er no sino Outpost e colete 3 ervas: Blood-Stopper Vine (perto do sino Axemaster's Holding Cell), Congealeaf (perto da porta aberta com a Rusted Loong Key) e Blemish Goldweed (perto do Long Pillar de Weeping Creek Valley).",
+          "ponto_sem_retorno": "Terminar Apprentice Healer ANTES de derrotar Jing Ye, The Outlaw"
+        },
+        {
+          "capitulo": "r02",
+          "texto": "A Healer's Mercy: aceite com Yu'er no sino Thieves' Camp e cure os 4 ladrões: 1) e 2) caverna pequena e caverna grande perto do sino Outlaw Trap; 3) descendo a escada gigante perto do sino Cliffside Lodge; 4) atrás da porta trancada do Thieves' Camp (a Thieves' Camp Dungeon Key fica embaixo do porão da cabana, perto do sino Cliffside Lodge).",
+          "ponto_sem_retorno": "Terminar ANTES de derrotar Bai Chilian"
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Flesh Lily (parte 2): em Pangzhen, depois de derrotar Chang Hong, The Thunder Spear, entre na casa de Yu'er logo à frente e reviva o velho com a Flesh Lily normal."
+        }
+      ]
+    },
+    {
+      "id": "lost-and-found",
+      "nome": "Lost and Found",
+      "descricao": "Complete All [Quick Hand's Requests]",
+      "tipo": "bronze",
+      "perdivel": false,
+      "onde": "Pedidos de Quick Hand Zhang: devolver tesouros no esconderijo dele",
+      "etapas": [
+        {
+          "capitulo": "r02",
+          "texto": "Resgate Quick Hand Zhang perto do sino Trail of Cages e aceite o pedido no esconderijo dele (perto do sino Thieves' Camp). Crimson Forest: 3 tesouros."
+        },
+        {
+          "capitulo": "r03",
+          "texto": "Village of Lu: 3 tesouros para devolver a Quick Hand Zhang."
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Pangzhen: 4 tesouros para devolver a Quick Hand Zhang."
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Meigu Lake: 4 tesouros para devolver a Quick Hand Zhang."
+        },
+        {
+          "capitulo": "r08",
+          "texto": "Mirage Estate: 3 tesouros. O troféu vem quando entregar o último conjunto."
+        }
+      ]
+    },
+    {
+      "id": "even-trees-know-sorrow",
+      "nome": "Even Trees Know Sorrow",
+      "descricao": "Complete [Heart of the Banyan]",
+      "tipo": "prata",
+      "perdivel": false,
+      "onde": "Tale 'Heart of the Banyan': 5 desafios das Banyan Trees",
+      "instrucoes": [
+        "Começa sozinha depois de encontrar a Illusion of Inanis pela 2ª vez.",
+        "Cada desafio tem ondas de inimigos e termina com a revanche de um chefe. Se morrer, volta na onda em que morreu."
+      ],
+      "etapas": [
+        {
+          "capitulo": "r02",
+          "texto": "Desafio da Banyan Tree de Crimson Forest."
+        },
+        {
+          "capitulo": "r04",
+          "texto": "Desafio da Banyan Tree de Pangzhen."
+        },
+        {
+          "capitulo": "r05",
+          "texto": "Desafio da Banyan Tree de Mandate Encampment."
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Desafio da Banyan Tree de Meigu Lake."
+        },
+        {
+          "capitulo": "r07",
+          "texto": "Desafio da Banyan Tree de Mountain of Imprisonment."
+        }
+      ]
+    },
+    {
+      "id": "a-tempered-ten",
+      "nome": "A Tempered Ten",
+      "descricao": "Perform Tempering on 10 weapons",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Disponível depois de conhecer Myst, em Pangzhen.",
+        "Faça Soul Temper em 10 armas. Cada arma só pode ser temperada uma vez e precisa de um material único (locais no guia de coletáveis do PowerPyx)."
+      ]
+    },
+    {
+      "id": "overwhelming-force",
+      "nome": "Overwhelming Force",
+      "descricao": "Upgrade a weapon to Level 30",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Depois de conhecer Forge, em Weeping Creek Valley, dá para melhorar armas em qualquer sino.",
+        "Leve UMA arma ao nível 30. Os materiais estão pelo mapa ou na loja."
+      ]
+    },
+    {
+      "id": "listen-to-every-flower",
+      "nome": "Listen to Every Flower",
+      "descricao": "Collect 10 Memory Flowers",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Cada Memory Flower tem de 2 a 6 pétalas. Uma flor completa aumenta o HP em 5% a 10%.",
+        "Complete 10 flores inteiras (locais no guia de coletáveis do PowerPyx)."
+      ]
+    },
+    {
+      "id": "collectors-notes",
+      "nome": "Collector's Notes",
+      "descricao": "Collect 30 Accessories",
+      "tipo": "prata",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Colete 30 acessórios dos mais de 60 do jogo. Perder alguns perdíveis não tem problema."
+      ]
+    },
+    {
+      "id": "phantom-arsenal",
+      "nome": "Phantom Arsenal",
+      "descricao": "Perform Tempering on 10 Phantom Edges",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Disponível depois de conhecer Myst, em Pangzhen.",
+        "Faça Soul Temper em 10 Phantom Edges. Cada uma só pode ser temperada uma vez e precisa de um material único."
+      ]
+    },
+    {
+      "id": "skill-over-strength",
+      "nome": "Skill Over Strength",
+      "descricao": "Upgrade a Phantom Edge to Level 30",
+      "tipo": "bronze",
+      "perdivel": false,
+      "capitulos": [],
+      "instrucoes": [
+        "Depois de conhecer Forge, em Weeping Creek Valley, dá para melhorar Phantom Edges em qualquer sino.",
+        "Leve UMA Phantom Edge ao nível 30."
+      ]
+    },
+    {
+      "nome": "An Unwavering Heart",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r01"
+      ],
+      "onde": "História: passar pelo Outpost (o sino Outpost fica em Weeping Creek Valley)"
+    },
+    {
+      "nome": "Blossom of False Salvation",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r03"
+      ],
+      "onde": "História: sair de Village of Lu rumo a Pangzhen"
+    },
+    {
+      "nome": "A World Gone Hollow",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r08"
+      ],
+      "onde": "História: resolver a fechadura da cabeça de serpente na Green Serpent House (caminho para Mirage Estate)"
+    },
+    {
+      "nome": "Blood Heralds the Dawn",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "r08"
+      ],
+      "onde": "História: atravessar Mirage Estate"
+    },
+    {
+      "nome": "Blotting Out the Sky",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Nowhere to Stand",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História, em Mirrorwood (o guia não diz a região)"
+    },
+    {
+      "nome": "Into the Deadly Trap",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Who Can Judge?",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Where Have Old Friends Gone?",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Muddy Waters Run Deep",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Through Frost and Snow",
+      "perdivel": false,
+      "historia": true,
+      "onde": "História (o guia não diz a região)"
+    },
+    {
+      "nome": "Complete Mastery",
+      "perdivel": false,
+      "instrucoes": [
+        "4 fragmentos de Sha-Chi Amber formam 1 âmbar: são 40 fragmentos no total.",
+        "O jogo tem 44 fontes de fragmento. Os locais estão no mapa interativo do metabot.gg."
+      ]
+    },
+    {
+      "nome": "Leave No Stone Unturned",
+      "perdivel": false,
+      "instrucoes": [
+        "4 fragmentos de Blackstone formam 1 pedra: são 40 fragmentos no total.",
+        "O jogo tem 43 fontes de fragmento. Os locais estão no mapa interativo do metabot.gg."
+      ]
+    },
+    {
+      "nome": "Turning the Tide",
+      "perdivel": false,
+      "conferir": true,
+      "onde": "Chefe You Loong, líder da Blackwater Crew, duas vezes",
+      "instrucoes": [
+        "O PowerPyx diz que You Loong aparece em Pangzhen e em Meigu Lake. Confira no guia se as duas lutas contam para esta conquista."
+      ],
+      "etapas": [
+        {
+          "capitulo": "r04",
+          "texto": "You Loong pode aparecer aqui em Pangzhen (CONFERIR se esta luta conta)."
+        },
+        {
+          "capitulo": "r06",
+          "texto": "Luta contra You Loong em Meigu Lake."
+        }
+      ]
+    }
+  ]
+}
