@@ -3,6 +3,19 @@
 Biblioteca de guias de conquistas usada pelo **Argos**, a sobreposição que mostra as conquistas da Steam
 do jogo aberto e avisa dos **perdíveis** antes do ponto sem retorno.
 
+## Baixar o Argos
+
+**[Baixar o Argos.zip (Windows)](https://github.com/ErKDev01/argos-guias/releases/latest/download/Argos.zip)**
+
+1. Descompacte o zip em qualquer pasta.
+2. Abra o **Argos.exe**.
+3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+
+Precisa da Steam instalada. Os arquivos `.json` deste repositório são os guias: não é preciso baixá-los,
+o Argos faz isso sozinho.
+
+## Guias
+
 O Argos baixa daqui, sozinho, o guia de cada jogo instalado no PC. Não é preciso fazer nada.
 
 ## Jogos com guia
