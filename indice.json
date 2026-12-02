@@ -1,6 +1,12 @@
 {
   "versao": 1,
   "guias": {
+    "2124490": {
+      "nome": "SILENT HILL 2",
+      "arquivo": "guias/2124490.json",
+      "sha256": "1215dab3bc5a1511dd0d00235788e001807fc4c9a250e68b37bcd2353a9fcc36",
+      "atualizado": "2026-12-02"
+    },
     "4115450": {
       "nome": "Phantom Blade Zero",
       "arquivo": "guias/4115450.json",

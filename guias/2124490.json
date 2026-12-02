@@ -1,0 +1,797 @@
+{
+  "_comentario": "Guia do Silent Hill 2 (Remake 2024) para o Argos. Fonte: PowerPyx (roadmap, coletáveis por área, fotos, vislumbres, memorandos e finais), lido em 02/12/2026. Regra do jogo: saiu da área, não volta; tudo é perdível numa mesma jogada. Plano do guia: 1ª jogada com todos os coletáveis e os 3 finais normais; 2ª no Novo Jogo+ para os finais extras, motosserra, menos de 10 h, sem rádio e sem armas de fogo.",
+  "versao_schema": 2,
+  "jogo": {
+    "nome": "SILENT HILL 2",
+    "plataforma": "PC",
+    "steam_appid": "2124490"
+  },
+  "fontes": [
+    "https://www.powerpyx.com/silent-hill-2-remake-trophy-guide-roadmap/",
+    "https://www.powerpyx.com/silent-hill-2-remake-collectible-guide-100-walkthrough/",
+    "https://www.powerpyx.com/silent-hill-2-remake-all-strange-photo-locations/",
+    "https://www.powerpyx.com/silent-hill-2-remake-all-glimpses-of-the-past-locations/",
+    "https://www.powerpyx.com/silent-hill-2-remake-all-memo-locations/",
+    "https://www.powerpyx.com/silent-hill-2-remake-all-endings-guide/"
+  ],
+  "capitulos": [
+    {
+      "id": "a01",
+      "ordem": 1,
+      "nome": "South Vale (Leste)"
+    },
+    {
+      "id": "a02",
+      "ordem": 2,
+      "nome": "Edifício Wood Side"
+    },
+    {
+      "id": "a03",
+      "ordem": 3,
+      "nome": "Edifício Blue Creek"
+    },
+    {
+      "id": "a04",
+      "ordem": 4,
+      "nome": "South Vale (Oeste)"
+    },
+    {
+      "id": "a05",
+      "ordem": 5,
+      "nome": "Hospital Brookhaven"
+    },
+    {
+      "id": "a06",
+      "ordem": 6,
+      "nome": "Hospital Brookhaven (Outro Mundo)"
+    },
+    {
+      "id": "a07",
+      "ordem": 7,
+      "nome": "South Vale (Outro Mundo)"
+    },
+    {
+      "id": "a08",
+      "ordem": 8,
+      "nome": "South Vale (Oeste, de volta)"
+    },
+    {
+      "id": "a09",
+      "ordem": 9,
+      "nome": "Sociedade Histórica de Silent Hill"
+    },
+    {
+      "id": "a10",
+      "ordem": 10,
+      "nome": "Prisão Toluca"
+    },
+    {
+      "id": "a11",
+      "ordem": 11,
+      "nome": "Labirinto"
+    },
+    {
+      "id": "a12",
+      "ordem": 12,
+      "nome": "Lago Toluca"
+    },
+    {
+      "id": "a13",
+      "ordem": 13,
+      "nome": "Hotel Lakeview"
+    },
+    {
+      "id": "a14",
+      "ordem": 14,
+      "nome": "Hotel Lakeview (Outro Mundo)"
+    }
+  ],
+  "trofeus": [
+    {
+      "nome": "Enjoy Your Stay",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a01"
+      ],
+      "onde": "Automática: cena na Wiltse Rd, quando você pega o mapa de South Vale"
+    },
+    {
+      "nome": "Nice and Cozy",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a02"
+      ],
+      "onde": "Automática ao entrar no Edifício Wood Side"
+    },
+    {
+      "nome": "Otherworldly",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a02"
+      ],
+      "onde": "Automática ao interagir com a porta vermelha do Apartamento 201"
+    },
+    {
+      "nome": "Passed",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a03"
+      ],
+      "onde": "Automática depois da luta contra o Pyramid Head no Edifício Blue Creek"
+    },
+    {
+      "nome": "Uncanny",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a04"
+      ],
+      "onde": "Automática ao conhecer Maria no Rosewater Park"
+    },
+    {
+      "nome": "Admitted",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a05"
+      ],
+      "onde": "Automática ao chegar ao Hospital Brookhaven"
+    },
+    {
+      "nome": "Nightmare Fuel",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a05"
+      ],
+      "onde": "Chefe obrigatório: Lábio Carnal"
+    },
+    {
+      "nome": "Alone Again",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a06"
+      ],
+      "onde": "Sobreviver à perseguição do Pyramid Head"
+    },
+    {
+      "nome": "Into the Abyss",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a09"
+      ],
+      "onde": "Chegar ao fim da longa escadaria"
+    },
+    {
+      "nome": "Unforgivable",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a11"
+      ],
+      "onde": "Chefe obrigatório: Papai Abstrato"
+    },
+    {
+      "nome": "Inner Sanctum",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a11"
+      ],
+      "onde": "Entrar no quarto do Pyramid Head, na área octogonal"
+    },
+    {
+      "nome": "A Human Being",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a11"
+      ],
+      "onde": "Matar Eddie no fim do Labirinto"
+    },
+    {
+      "nome": "Glimmer of Hope",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a12"
+      ],
+      "onde": "Automática ao atravessar o lago de barco e chegar ao jardim do hotel"
+    },
+    {
+      "nome": "Truly Special",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a13"
+      ],
+      "onde": "Chegar ao Quarto 312"
+    },
+    {
+      "nome": "Obsolete",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a14"
+      ],
+      "onde": "Derrotar os dois Pyramid Heads"
+    },
+    {
+      "nome": "That Part of Me",
+      "perdivel": false,
+      "historia": true,
+      "capitulos": [
+        "a14"
+      ],
+      "onde": "Derrotar o chefe final"
+    },
+    {
+      "nome": "No Turning Back Now",
+      "perdivel": true,
+      "capitulos": [
+        "a01"
+      ],
+      "onde": "Plataforma de Observação, logo no começo",
+      "instrucoes": [
+        "Depois da primeira cena, quando James pode andar, vire-se e siga a estrada da esquerda até o fim. O jogo vira você sozinho e a conquista sai."
+      ],
+      "ponto_sem_retorno": "Logo no início do jogo"
+    },
+    {
+      "nome": "Let's NOT Party!",
+      "perdivel": true,
+      "capitulos": [
+        "a02"
+      ],
+      "onde": "Edifício Wood Side, 2º andar, Apartamento 207",
+      "instrucoes": [
+        "Atire nos 11 balões que formam \"Welcome Home\": precisa de 11 balas. Salve antes (a sala de save da recepção tem um atalho pela escada de incêndio logo antes do 207).",
+        "Munição no 2º andar: 7 no 217, 2 no 210, 3 no 207, 1 no 208, 3 no 205 e 3 na sala de save da recepção (no combate Leve). Há mais no 3º andar e dá para voltar."
+      ],
+      "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+    },
+    {
+      "nome": "Leftovers",
+      "perdivel": true,
+      "capitulos": [
+        "a04"
+      ],
+      "onde": "Pete's Bowl-O-Rama, no extremo oeste",
+      "instrucoes": [
+        "Depois do Rosewater Park, ignore o Jack's Inn e vá até o Pete's Bowl-O-Rama. Examine a caixa de pizza aberta num banco (conta também como Vislumbre do Passado)."
+      ],
+      "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+    },
+    {
+      "nome": "All Seems in Order",
+      "perdivel": true,
+      "capitulos": [
+        "a08"
+      ],
+      "onde": "Jack's Inn, Quarto 106",
+      "instrucoes": [
+        "Na volta a South Vale (depois do hospital), entre no Quarto 106 do Jack's Inn e examine a parede danificada atrás da cama.",
+        "Não dá para fazer na primeira visita ao Jack's Inn: a parede ainda não está danificada."
+      ],
+      "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+    },
+    {
+      "nome": "Scourge of Toluca Lake",
+      "perdivel": true,
+      "capitulos": [
+        "a12"
+      ],
+      "onde": "Lago Toluca, logo depois da luta com Eddie",
+      "instrucoes": [
+        "No cais com o barco, fique parado na água por 10 minutos em vez de remar até a luz."
+      ],
+      "ponto_sem_retorno": "Antes de remar até a luz"
+    },
+    {
+      "nome": "It's Bread",
+      "perdivel": true,
+      "capitulos": [
+        "a13"
+      ],
+      "onde": "Hotel Lakeview, área de funcionários, cozinha",
+      "instrucoes": [
+        "Desça pelo elevador de funcionários (você fica sem itens lá). Na cozinha, à esquerda, há uma bandeja de pão: interaja com ela."
+      ],
+      "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+    },
+    {
+      "nome": "James of All Trades",
+      "perdivel": true,
+      "onde": "Uma morte com cada arma numa mesma jogada",
+      "instrucoes": [
+        "Mate pelo menos um inimigo com Tábua de Madeira, Cano de Ferro, Pistola, Escopeta e Rifle na mesma jogada."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "Tábua de Madeira: mate pelo menos um inimigo com ela agora.",
+          "ponto_sem_retorno": "A tábua é trocada pelo Cano em South Vale (Oeste)"
+        },
+        {
+          "capitulo": "a02",
+          "texto": "Pistola: você a encontra aqui. Mate um inimigo com ela."
+        },
+        {
+          "capitulo": "a04",
+          "texto": "Cano de Ferro: substitui a tábua aqui. Mate um inimigo com ele."
+        },
+        {
+          "capitulo": "a05",
+          "texto": "Escopeta: você a encontra aqui. Mate um inimigo com ela."
+        },
+        {
+          "capitulo": "a10",
+          "texto": "Rifle: você o encontra aqui. Mate um inimigo com ele."
+        }
+      ]
+    },
+    {
+      "nome": "Radio Silence",
+      "perdivel": true,
+      "onde": "Terminar o jogo sem usar o rádio",
+      "instrucoes": [
+        "O rádio liga na cena do primeiro inimigo (quando você pega a Tábua). Abra o inventário e desligue na hora; não ligue mais.",
+        "Dá para ativar um indicador visual do rádio nas opções de Acessibilidade. Se perder, dá para fazer no Novo Jogo+."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "Assim que a cena do primeiro inimigo acabar, abra o inventário e desligue o rádio.",
+          "ponto_sem_retorno": "Logo depois da cena do primeiro inimigo"
+        }
+      ]
+    },
+    {
+      "nome": "Pieces Unarranged",
+      "perdivel": true,
+      "onde": "26 Fotos Estranhas numa mesma jogada",
+      "instrucoes": [
+        "Todas na mesma jogada. Saiu da área, não volta. A conquista sai na última."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "Foto 1: à esquerda da porta do Edifício Wood Side, atrás da cerca, no chão entre um poste e um barril azul com sacos de lixo. Foto 2: ao sul da Neely St, antes de virar na Saul St; quebre a vitrine da loja à direita da The Dance Company.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a02",
+          "texto": "Foto 3: Apartamento 102, num carrinho ao lado da TV (pegue a 2F Hallway Key e volte à recepção: o portão oeste abre). Foto 4: Apartamento 210, na última janela da sala (entre pelo 212 e passe pela varanda).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a03",
+          "texto": "Foto 5: escada do 1º andar, no chão ao lado de um barril. Foto 6: no quarto, no chão, ao voltar à sala do relógio com o item The Second Hand.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a04",
+          "texto": "Foto 7: Rosewater Park, no primeiro recanto à direita, num banco de pedra. Foto 8: garagem fora do parque, num armário vermelho ao lado do carro erguido (use a alavanca do macaco no fundo). Foto 9: Heaven's Night, no espelho do camarim (MUITO PERDÍVEL: pegue antes de entrar em Moonlight Grove). Foto 10: Moonlight Grove, ao lado de uma fonte no caminho sul (pegue antes de entrar no cinema). Foto 11: Cinema Reverie, nas poltronas do lado direito, alguns degraus acima, atrás do Eddie (pegue antes de sair do cinema).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a05",
+          "texto": "Foto 12: Sala de Observação, numa mesa (entre pelo duto de ventilação até o Quarto L3, em frente ao posto de enfermagem). Foto 13: Sala de Exame 1 do 1º andar, na gaveta do fundo (precisa da 1F Inner Ward Key e da Radiograph of a Pelvis).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a06",
+          "texto": "Foto 14: Quarto C5, na mesa de cabeceira, pelo buraco bem à sua frente. Foto 15: piscina do 1º andar, num banco no fundo.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a07",
+          "texto": "Foto 16: fim da Katz St, em frente ao Lucky Jade Restaurant, no banco do motorista de um carro (quebre o vidro).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a09",
+          "texto": "Foto 17: segunda sala à esquerda, atrás do vidro de um armário perto da porta trancada (MUITO PERDÍVEL: pegue antes de descer a escada do fundo).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a10",
+          "texto": "Foto 18: Cela E13, numa prateleira (precisa do Medium Weight; quebre a parede da Cela E1 para passar). Foto 19: depósito da Seção Administrativa, na mesa (pela Boar Door no Bloco B e a porta dos fundos do depósito).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a11",
+          "texto": "Foto 20: sala depois da sala octogonal cheia de insetos, subindo a escada à esquerda. Foto 21: no chão da escada do cubo giratório, depois de girar o cubo na vertical duas vezes na 3ª volta até aparecer o símbolo riscado (MUITO PERDÍVEL: impossível depois de entrar na Ruined Area).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a12",
+          "texto": "Foto 22: atrás de uns degraus, contornando o prédio pela direita, antes de pegar o barco (MUITO PERDÍVEL: pegue antes de subir no barco).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a13",
+          "texto": "Foto 23: Quarto 104, na mesa de cabeceira. Foto 24: cozinha do Venus Tears, vire à direita, prateleira de bebidas atrás do bar.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a14",
+          "texto": "Foto 25: banheiro do Quarto 302 (empurre o carrinho que bloqueia a entrada). Foto 26: passarela depois do longo corredor (depois dos ovos Scarlet e Rust-Colored), contorne pela direita, logo antes da escada que desce para a água (ignore a escada que sobe).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        }
+      ]
+    },
+    {
+      "nome": "Echoes",
+      "perdivel": true,
+      "onde": "26 Vislumbres do Passado numa mesma jogada",
+      "instrucoes": [
+        "São paredes e objetos que dão um flashback do jogo original (som e distorção na tela). Não aparecem no inventário nem no modo de alto contraste: anote os que já viu.",
+        "Todos na mesma jogada. Saiu da área, não volta."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "1: túnel bloqueado, logo depois de sair do Silent Hill Ranch pela porta trancada, antes do próximo portão. 2: placa \"Do not enter\" na cerca de arame da Vachss Rd (depois da cena do inimigo na névoa). 3: sangue no chão: depois do primeiro inimigo, saia pela janela, passe o portão do jardim e vire à direita. 4: caçamba azul à direita da porta do Edifício Wood Side. 5: vão da barricada branca no fim da Katz St.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a02",
+          "texto": "6: parede arranhada no quarto do Apartamento 213 (precisa da 2F Hallway Key).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a03",
+          "texto": "7: rack de TV quebrado à sua frente ao sair do Apartamento 110 (logo depois de pular no buraco). 8: cadáver na escada: ajuste o ponteiro dos segundos no 3 (9:10:15) para abrir a porta \"S\" do 1º andar e volte à escada.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a04",
+          "texto": "9: pizza num banco no fundo à esquerda do Pete's Bowl-O-Rama (é também a conquista Sobras). 10: portão com grades na escada logo ao sul do Pete's Bowl-O-Rama, antes da barricada.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a05",
+          "texto": "11: tecido azul num cesto da lavanderia do 2º andar. 12: cama do Quarto M1, no fim do corredor. 13: máquina de escrever na sala de Prontuários. 14: no terraço, ande pela passarela em frente à próxima porta (MUITO PERDÍVEL: antes de entrar na sala do terraço). 15: parede manchada de sangue atrás da porta do Quarto I3, depois de uma cena.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a06",
+          "texto": "16: marcas de mãos na parede leste do Quarto M5.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a07",
+          "texto": "17: o seu mapa antigo no balcão do Neely's Bar.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a10",
+          "texto": "18: objeto na mesa do refeitório, à direita depois de descer. 19: santuário na parede da Cela A3. 20: parte quebrada no meio da parede dos chuveiros, virando à direita (tabuleta sobre um pano). 21: objeto no chão a sudoeste da Sala de Descanso.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a11",
+          "texto": "22: forca quebrada: da sala da jaula suspensa, pegue o caminho oeste e quebre a parede frágil logo à direita.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a13",
+          "texto": "23: câmera antiga numa pequena fonte, indo para o norte a partir da Maçã. 24: mala no chão do Quarto 212. 25: objeto numa prateleira da despensa.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a14",
+          "texto": "26: sofá da Sala de Leitura (o último: libera a conquista).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        }
+      ]
+    },
+    {
+      "nome": "Archivist",
+      "perdivel": true,
+      "conferir": true,
+      "onde": "68 memorandos numa mesma jogada",
+      "instrucoes": [
+        "Todos na mesma jogada. Jogo normal e Novo Jogo+ têm cada um um memorando exclusivo; o guia recomenda pegar todos no jogo normal.",
+        "Áreas sem memorandos: Edifício Blue Creek, South Vale (Oeste, de volta), Sociedade Histórica, Labirinto e Lago Toluca."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "18 memorandos. Floricultura (mesa, logo após pegar o mapa); corpo na Martin St (Matchbook) e nota alguns passos ao norte; Big Jay's Cafe (mesa); loja Groovy Music (balcão); Katz St, à esquerda da porta ao lado do Wood Side (Texan Cafe Flyer); fim da Katz St, no chão perto da barricada; corpo na Saul St, em frente ao Motor Home (Old Map); 3 notas na trilha de sangue da Saul St até o Motor Home; dentro do Motor Home (mesa); Saul Street Apartments: térreo atrás da estante movida e andar de cima pelo duto perto do Apartamento 7; Sanders St: 2 notas junto ao corpo ao lado do caminhão; Neely's Bar (balcão) e quarto dos fundos (destranque, mova o carrinho, suba pelo alçapão).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a02",
+          "texto": "3 memorandos. Recepção: armário embaixo da escada à esquerda; 3º andar: gaveta antes do Apartamento 310 (precisa da 2F Small Staircase Key); parede do Apartamento 312 (pelo 310 e a varanda).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a04",
+          "texto": "3 memorandos. Fim oeste da Nathan Ave, perto de um corpo (depois de conhecer Maria); Jack's Inn: quadro de avisos da recepção; Quarto 107 do Jack's Inn (quebre a janela do 108 e a parede). No Novo Jogo+ há também a Cryptic Letter no cofre do Bowl-O-Rama.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a05",
+          "texto": "13 memorandos. Quadro da recepção; Sala de Exame 3 (quebre a janela, mesa da sala ao lado); janela do posto de enfermagem do 2º andar; 3 fichas de pacientes no balcão da Sala do Diretor; pôster do Quarto C1; Prontuários do 1º andar (pelo buraco no Quarto L1); banco da Sala de Raio-X do 3º andar; quadro da Sala dos Médicos; bancada atrás do posto de enfermagem; cofre da Sala do Diretor (3 pulseiras + botão do cofre); página de diário no chão ao voltar do terraço (MUITO PERDÍVEL).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a06",
+          "texto": "9 memorandos. Cadeira de rodas logo após a primeira porta da Sala de Convivência; mesa da Sala de Raio-X do 3º andar; chão do Quarto M3 (quebre a parede); cama da Sala de Observação; banco da Sala do Diretor; mesinha do Quarto I7 (escada no escritório); chão do banheiro trancado (depois do gerador); banco do vestiário; escada depois da porta com dois anéis, um patamar abaixo (MUITO PERDÍVEL).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a07",
+          "texto": "2 memorandos. Trailer com ponto de save (lado leste, depois do túnel), na mesa; atenda o orelhão tocando perto da Martin St.",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a10",
+          "texto": "9 memorandos. Arsenal (ao lado do armário de armas); cama da Cela E4 (Corredor da Morte); 2º andar ao lado da porta trancada; parede da Cela D5; Cela C4 (Shiv Key), nos canos; banco do vestiário; cabine 7 da Sala de Visitas; mesa da sala atrás da Enfermaria; parede da Cela F6 no porão (Dove Door).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a13",
+          "texto": "10 memorandos (lista vinda do resumo do guia: confira os detalhes). Sala de Utilidades no andar de baixo; carta automática depois da cena no restaurante; balcão do check-in; Lost & Found (quebre a parede no Cafe Toluca; só no jogo normal, no Novo Jogo+ é trocado); 3 fotos no Quarto 205 escondido (arrume os livros da estante como no quadro da sala); lareira da Sala de Conferências do 3º andar; na entrada do Quarto 107; caixa-quebra-cabeça do escritório do gerente (3 pedras preciosas da área de funcionários).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        },
+        {
+          "capitulo": "a14",
+          "texto": "1 memorando: mesa do escritório do gerente na área de funcionários (elevador do 2º andar ao porão, atravesse o porão alagado e suba).",
+          "ponto_sem_retorno": "Antes de sair desta área: depois não dá para voltar"
+        }
+      ]
+    },
+    {
+      "nome": "Making Peace",
+      "perdivel": true,
+      "onde": "Final \"Partida\" (jogo normal ou Novo Jogo+)",
+      "instrucoes": [
+        "Mantenha a vida alta. Examine a Foto de Mary e a Carta de Mary no inventário várias vezes. Não examine a Faca de Angela.",
+        "Ouça a conversa inteira no longo corredor antes do chefe final.",
+        "Dica do guia: faça um save manual no último ponto de save antes do penúltimo chefe (o de 9 quadrados vermelhos) para fazer os três finais normais recarregando."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a14",
+          "texto": "Ouça a conversa inteira no corredor antes do chefe final.",
+          "ponto_sem_retorno": "Até entrar na sala do chefe final"
+        }
+      ]
+    },
+    {
+      "nome": "Vicious Circle",
+      "perdivel": true,
+      "onde": "Final \"Maria\" (o mais difícil dos três normais)",
+      "instrucoes": [
+        "Não deixe Maria tomar muito dano. Não examine a Foto de Mary, a Carta de Mary nem a Faca de Angela.",
+        "Não ouça a conversa inteira no corredor antes do chefe final."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a04",
+          "texto": "Converse com Maria o máximo possível: tente entrar na Sociedade Histórica, fale com ela segurando o vestido no andar de cima do Jack's Inn e em frente à Mansão Baldwin."
+        },
+        {
+          "capitulo": "a05",
+          "texto": "Volte para ver Maria com frequência (duas cenas: depois da primeira pulseira e depois da Rooftop Key)."
+        },
+        {
+          "capitulo": "a11",
+          "texto": "Vá ver Maria com frequência no Labirinto."
+        },
+        {
+          "capitulo": "a13",
+          "texto": "No quebra-cabeça do espelho, coloque a Maçã Madura (Ripe Apple) no prato."
+        },
+        {
+          "capitulo": "a14",
+          "texto": "Passe pela porta em que você colocar o Ovo Escarlate (Scarlet Egg). Não ouça a conversa inteira no corredor.",
+          "ponto_sem_retorno": "Até entrar na sala do chefe final"
+        }
+      ]
+    },
+    {
+      "nome": "Only Way Out",
+      "perdivel": true,
+      "onde": "Final \"Na Água\"",
+      "instrucoes": [
+        "Mantenha a vida baixa (no vermelho) o máximo possível, principalmente do penúltimo chefe até o final. Examine a Faca de Angela várias vezes; não examine a Foto nem a Carta de Mary.",
+        "Ouça a conversa inteira no corredor antes do chefe final."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a13",
+          "texto": "No quebra-cabeça do espelho, coloque a Maçã Podre (Rotten Apple) no prato."
+        },
+        {
+          "capitulo": "a14",
+          "texto": "Passe pela porta em que você colocar o Ovo Cor de Ferrugem (Rust-Colored Egg).",
+          "ponto_sem_retorno": "Até entrar na sala do chefe final"
+        }
+      ]
+    },
+    {
+      "nome": "Defy Even Death",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Final \"Renascimento\": só no Novo Jogo+",
+      "instrucoes": [
+        "No Novo Jogo+, junte os 4 itens e termine o jogo normalmente. Com os 4 no inventário, este final passa por cima dos normais.",
+        "Salve antes de pegar o último item (Lost Memories) para poder escolher entre este e os finais normais."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "(Novo Jogo+) Livro Crimson Ceremony: no cemitério onde você encontra Angela, numa cova isolada na beira d'água junto a uma árvore.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a04",
+          "texto": "(Novo Jogo+) White Chrism: dentro da Mansão Baldwin, numa mesa (depois do Jack's Inn).",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a09",
+          "texto": "(Novo Jogo+) Obsidian Goblet: na sala principal com o quadro do Pyramid Head, vire-se: numa fenda da parede à direita.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a13",
+          "texto": "(Novo Jogo+) Lost Memories: no Lost & Found, no lugar da nota do jogo normal.",
+          "novo_jogo_mais": true
+        }
+      ]
+    },
+    {
+      "nome": "The Goodest Boi",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Final \"Cachorro\": só no Novo Jogo+",
+      "instrucoes": [
+        "Junte as duas partes da chave para fazer a Dog Key e use na porta da Sala de Observação, ao lado do Quarto 312. O final acontece na hora."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "(Novo Jogo+) Broken Key Part 1: no Pet Center, ao lado do Big Jay's na Neely St, na sala dos fundos.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a04",
+          "texto": "(Novo Jogo+) Broken Key Part 2: depois da Mansão Baldwin, na Katz St, portão com um osso ao lado da primeira casa do lado norte; está na casinha do cachorro.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a13",
+          "texto": "(Novo Jogo+) Use a Dog Key na porta da Sala de Observação, ao lado do Quarto 312.",
+          "novo_jogo_mais": true
+        }
+      ]
+    },
+    {
+      "nome": "Tinfoil Hat",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Final \"OVNI\": só no Novo Jogo+",
+      "instrucoes": [
+        "Pegue a Blue Gem e use em 4 lugares. A pedra brilha mais a cada uso."
+      ],
+      "etapas": [
+        {
+          "capitulo": "a01",
+          "texto": "(Novo Jogo+) Blue Gem: joalheria ao lado do Pet Center; quebre a vitrine esquerda e pegue da caixa aberta. 1º uso: telhado do Saul Street Apartments, no grafite de olho atrás de um duto.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a04",
+          "texto": "(Novo Jogo+) 2º uso: no píer do Rosewater Park onde você conhece Maria.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a12",
+          "texto": "(Novo Jogo+) 3º uso: assim que descer do barco depois de atravessar o lago.",
+          "novo_jogo_mais": true
+        },
+        {
+          "capitulo": "a13",
+          "texto": "(Novo Jogo+) 4º uso: no Quarto 312, para disparar o final.",
+          "novo_jogo_mais": true
+        }
+      ]
+    },
+    {
+      "nome": "Party Like It's 2001",
+      "perdivel": false,
+      "onde": "Ver os 5 finais clássicos: Partida, Maria, Na Água, Renascimento e Cachorro",
+      "instrucoes": [
+        "Os finais ficam salvos no perfil, não no save manual: dá para recarregar e fazer outro.",
+        "O guia avisa que esta conquista pode travar: confira o contador depois de cada final e, se ficar em 4/5, refaça o que não contou."
+      ]
+    },
+    {
+      "nome": "I Saw That Town",
+      "perdivel": false,
+      "novo_jogo_mais": true,
+      "onde": "Terminar o Novo Jogo+ em qualquer dificuldade, com qualquer final"
+    },
+    {
+      "nome": "Lumberjack",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Motosserra: só no Novo Jogo+",
+      "instrucoes": [
+        "No Novo Jogo+, no Silent Hill Ranch logo depois do cemitério do começo: a motosserra está numa pilha de toras em frente à placa do rancho (dá para ouvir ao chegar perto)."
+      ]
+    },
+    {
+      "nome": "Faster Than Fog",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Terminar o jogo em menos de 10 horas",
+      "instrucoes": [
+        "Cenas contam, pausa não. O guia recomenda fazer no Novo Jogo+ ignorando o resto (leva umas 4 a 6 horas). Pode travar segundo o guia."
+      ]
+    },
+    {
+      "nome": "As Close as You Like",
+      "perdivel": true,
+      "novo_jogo_mais": true,
+      "onde": "Terminar o jogo sem matar inimigos com armas de fogo",
+      "instrucoes": [
+        "Atirar em quebra-cabeças e no cenário pode. O mais fácil é no Novo Jogo+, com a motosserra."
+      ]
+    },
+    {
+      "nome": "Shattered",
+      "perdivel": false,
+      "capitulos": [
+        "a01"
+      ],
+      "onde": "Quebrar 50 janelas (conta entre jogadas)",
+      "instrucoes": [
+        "Depois de pegar a Tábua, só South Vale (Leste) já tem mais de 50 janelas."
+      ]
+    },
+    {
+      "nome": "You Never Know...",
+      "perdivel": false,
+      "capitulos": [
+        "a01"
+      ],
+      "onde": "Tentar abrir portas trancadas 50 vezes (conta entre jogadas)",
+      "instrucoes": [
+        "Dá para fazer já em South Vale (Leste)."
+      ]
+    },
+    {
+      "nome": "Merciless",
+      "perdivel": false,
+      "onde": "50 inimigos finalizados com pisão (conta entre jogadas)",
+      "instrucoes": [
+        "Pise no inimigo caído (sem a motosserra equipada). Os insetos morrem com um pisão. O guia avisa que a contagem às vezes falha: continue pisando."
+      ]
+    },
+    {
+      "nome": "No Big Deal",
+      "perdivel": false,
+      "onde": "75 inimigos mortos com armas de fogo (conta entre jogadas)",
+      "instrucoes": [
+        "Melhor fazer na primeira jogada, já que no Novo Jogo+ você vai evitar armas de fogo."
+      ]
+    },
+    {
+      "nome": "Blunt Force Trauma",
+      "perdivel": false,
+      "onde": "75 inimigos mortos com armas brancas (conta entre jogadas)"
+    }
+  ]
+}
